@@ -19,7 +19,7 @@ Requires
 
 **Documentation**
 
-The library was created using 4diac. A detailed documentation of the project is in the works and a link to it will be added here as soon as it is published.
+The library was created using 4diac. A detailed documentation of the project is available [here](http://pvspeicher.htw-berlin.de/wp-content/uploads/2017/11/Jakobi-2017-Development-of-model-based-control-applications-compliant-with-IEC-61499.pdf)
 
 **Side notes**
 
