@@ -15,7 +15,7 @@ Requires
 *    To use the SIFBs, extract the .h and .cpp files from SIFB_source.zip into the respective modules.
 *    Add the modules to CMake and also add the following modules: FORTE_MODULE_Convert, FORTE_MODULE_Events, FORTE_MODULE_Functional, FORTE_MODULE_IEC61131, FORTE_MODULE_RT_Events, FORTE_MODULE_UTILS, FORTE_MODULE_Utils, FORTE_COM_FBDK (optional) (see: https://www.eclipse.org/4diac/documentation/html/installation/install.html#ownFORTE)
 *    Build FORTE 
-The project includes various applications that can be extracted from the Applications.zip file and copied to the project's root directory. ​* Alternatively, the Windows binary "forte.exe" and the Posix binary "forte" can be used on Windows and Linux distributions. In this case, no exporting or deployment is necessary.
+*    The project includes various applications that can be extracted from the Applications.zip file and copied to the project's root directory. ​* Alternatively, the Windows binary "forte.exe" and the Posix binary "forte" can be used on Windows and Linux distributions. In this case, no exporting or deployment is necessary.
 
 # **Documentation**
 
