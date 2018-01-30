@@ -20,7 +20,8 @@ Requires
 **Documentation**
 
 The library was created using 4diac. A detailed documentation of the project is in the works and a link to it will be added here as soon as it is published.
-Side notes
 
-    To use the FortePVForecaster and ForteLoadForecaster SIFBs instead of the regular PVForecaster and LoadForecaster BFBs, the exported PVForecaster and LoadForecaster source files have to be changed. The private methods and properties have to be changed to protected and the alg_initialize() and alg_updateMemory() methods have to be made virtual.
-    The Posix_Utils module will only run on a Posix system (i.e. Raspberry Pi). Attempting to build it on a Win32 system will result in compiler errors.
+**Side notes**
+
+To use the FortePVForecaster and ForteLoadForecaster SIFBs instead of the regular PVForecaster and LoadForecaster BFBs, the exported PVForecaster and LoadForecaster source files have to be changed. The private methods and properties have to be changed to protected and the alg_initialize() and alg_updateMemory() methods have to be made virtual.
+The Posix_Utils module will only run on a Posix system (i.e. Raspberry Pi). Attempting to build it on a Win32 system will result in compiler errors.
